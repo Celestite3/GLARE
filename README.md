@@ -1,7 +1,7 @@
 
 # Reinforced Active Learning for Large-Scale Virtual Screening with Learnable Policy Model
 
-[![NeurIPS](https://img.shields.io/badge/NeurIPS-2025-mediumpurple.svg)](https://neurips.cc/Conferences/2025)
+[![NeurIPS](https://img.shields.io/badge/NeurIPS-2025-mediumpurple.svg)](https://openreview.net/forum?id=49EjZytlus)
 [![Cuda](https://img.shields.io/badge/CUDA-12.2-dodgerblue.svg)]()
 [![Torch](https://img.shields.io/badge/PyTorch-1.13.1-salmon.svg)](https://pytorch.org/)
 
